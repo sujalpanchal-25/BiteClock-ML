@@ -1,4 +1,8 @@
-# 🛵 BiteClock (`biteclock-ml`) — *No Cap, Just Accurate Delivery ETAs*
+# 🛵 BiteClock (`BiteClock-ML`) — *No Cap, Just Accurate Delivery ETAs*
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://biteclock.streamlit.app/)
+
+**🌐 Live App:** [Food Delivery Time Predictor · Streamlit](https://biteclock.streamlit.app/)
 
 > **TL;DR:** Ever wondered when your food's actually gonna pull up? **BiteClock** trains a **781-tree Random Forest Bagging Regressor** on real delivery data (`Food_Delivery_Times.csv`) and wraps it in a sleek **dark-mode Streamlit app** so you get instant ETA predictions without the guesswork. ✨
 
@@ -83,10 +87,10 @@ Going from a single Decision Tree to a tuned 781-tree Bagging ensemble gave the 
 
 ---
 
-## 🧰 Repo Layout (`biteclock-ml`)
+## 🧰 Repo Layout (`BiteClock-ML`)
 
 ```text
-biteclock-ml/
+BiteClock-ML/
 ├── .streamlit/
 │   └── config.toml                # Dark theme settings
 ├── Assests/
@@ -110,8 +114,8 @@ biteclock-ml/
 
 ### 1. Clone the Repo
 ```bash
-git clone https://github.com/<your-username>/biteclock-ml.git
-cd biteclock-ml
+git clone https://github.com/sujalpanchal-25/BiteClock-ML.git
+cd BiteClock-ML
 ```
 
 ### 2. Install the Dependencies
